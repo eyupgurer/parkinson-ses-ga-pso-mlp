@@ -1,0 +1,4 @@
+﻿Model;Kişi sayısı;En az öznitelik;En çok öznitelik;Doğruluk (%);Dengeli doğruluk (%);Duyarlılık (%);Özgüllük (%);F1 (Parkinson);ROC-AUC;Parkinson grubunda doğru;Kontrol grubunda doğru
+Temel MLP;252;752;752;84,920635;76,496011;93,617021;59,375000;0,902564;0,857297;176;38
+GA + MLP;252;191;252;84,523810;77,260638;92,021277;62,500000;0,898701;0,869515;173;40
+PSO + MLP;252;169;238;84,523810;78,806516;90,425532;67,187500;0,897098;0,863531;170;43

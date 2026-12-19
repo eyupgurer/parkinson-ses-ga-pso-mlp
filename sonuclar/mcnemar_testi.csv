@@ -1,0 +1,3 @@
+﻿Karşılaştırma;Temelin yanlış, modelin doğru bildiği;Temelin doğru, modelin yanlış bildiği;Ki-kare;p
+Temel MLP - GA + MLP;11;12;0,000000;1,000000
+Temel MLP - PSO + MLP;12;13;0,000000;1,000000

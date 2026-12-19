@@ -1,0 +1,17 @@
+﻿Model;Aile;Öznitelik sayısı;Ortalama seçilme oranı
+GA + MLP;TQWT Features;432;0,282870
+GA + MLP;Wavelet Features;182;0,271429
+GA + MLP;MFCC;84;0,357143
+GA + MLP;Vocal Fold;22;0,236364
+GA + MLP;Baseline Features;21;0,314286
+GA + MLP;Formant Frequencies;4;0,300000
+GA + MLP;Bandwidth Parameters;4;0,300000
+GA + MLP;Intensity Parameters;3;0,333333
+PSO + MLP;TQWT Features;432;0,252315
+PSO + MLP;Wavelet Features;182;0,242857
+PSO + MLP;MFCC;84;0,280952
+PSO + MLP;Vocal Fold;22;0,263636
+PSO + MLP;Baseline Features;21;0,285714
+PSO + MLP;Formant Frequencies;4;0,300000
+PSO + MLP;Bandwidth Parameters;4;0,200000
+PSO + MLP;Intensity Parameters;3;0,266667
