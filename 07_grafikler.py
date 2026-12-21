@@ -49,8 +49,8 @@ def yakinsama(proje, klasor):
         ozet = gecmis.groupby("adim")["en_iyi_ic_puan"].agg(["mean", "min", "max"]) * 100
         eksen.plot(ozet.index, ozet["mean"], color=RENKLER[kod], label=f"{MODELLER[kod]} (5 tur ortalaması)")
         eksen.fill_between(ozet.index, ozet["min"], ozet["max"], color=RENKLER[kod], alpha=0.15, linewidth=0)
-    eksen.set_xlabel("Nesil / PSO adımı")
-    eksen.set_ylabel("En iyi iç dengeli doğruluk (%)")
+    eksen.set_xlabel("Generation / PSO adımı")
+    eksen.set_ylabel("En iyi iç balanced accuracy (%)")
     eksen.set_xlim(1, gecmis["adim"].max())
     eksen.legend(loc="lower right", frameon=False)
     eksen.grid(alpha=0.3, linewidth=0.5)

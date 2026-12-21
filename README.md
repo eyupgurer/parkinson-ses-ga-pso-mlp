@@ -1,4 +1,4 @@
-# Ses Kayıtlarından Parkinson Teşhisi: GA ve PSO ile Öznitelik Seçimi ve Yapay Sinir Ağı
+# Ses Kayıtlarından Parkinson Teşhisi: Genetik Algoritma ve Parçacık Sürü Optimizasyonu ile Öznitelik Seçimi ve Yapay Sinir Ağı
 
 Eyüp Gürer, Utkuhan Bulut
 Kocaeli Üniversitesi, Yazılım Mühendisliği
@@ -24,7 +24,7 @@ Veri seti: UCI Parkinson's Disease Classification (https://archive.ics.uci.edu/d
 
 ## Kurulum
 
-Python 3.13 ile test edilmiştir.
+Python 3.12 veya üstü gerekir (3.13 ve 3.14 ile test edilmiştir). `requirements.txt` içindeki sürümler Python 3.11 ve öncesinde kurulamaz. Sürümünüzü `python --version` ile görebilirsiniz.
 
 ```bash
 python -m venv .venv
