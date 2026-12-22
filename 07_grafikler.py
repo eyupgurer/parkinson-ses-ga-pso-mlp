@@ -1,4 +1,4 @@
-"""Rapordaki şekilleri kayıtlı sonuç dosyalarından üret."""
+"""Karşılaştırma şekillerini kayıtlı sonuç dosyalarından üret."""
 
 from pathlib import Path
 
